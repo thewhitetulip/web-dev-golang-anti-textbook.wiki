@@ -1,7 +1,7 @@
 Folks on Reddit were very helpful for me, below is the advice I got from them. Partially everything they told me, I have included in my book.
 
 - [x] handling errors rather than just printing them
-- [ ] non-cookie based authentication schemes such as JWT
+- [x] non-cookie based authentication schemes such as JWT
 - [x] When explaining how to make a form, you should explain CSRF and white-listing of parameters.
   done >  When explaining how to capture GET vs POST methods, be sure to explain the many security implications. (GET parameters are logged by reverse proxies and browser histories, web accelerators request GET w/o user clicking, GET is more likely to be cached, etc.) Even when explaining web server development, explain the security implications of binding to 127.0.0.1 vs 0.0.0.0. (I.e. when developing, do you trust everyone on the local network? What if you open your laptop in a cafe that happens to be across the street from Defcon?) Explain concepts like "never use a client filename without security scrubbing" and "security problems when using UTF-8"
 - [x] Have a chapter on middleware and using now standard context package. Touch on templates and strategies with templates (unless you want to limit the book to RESTful services). Mention advanced topics (do not necessarily expand on them though but keep readers appraised of possibilities) like content negotiation, cookies, HTTP2, custom headers
